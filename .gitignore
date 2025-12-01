@@ -1,0 +1,42 @@
+# PBRT / CMake / Visual Studio ignore rules
+
+# Build directories
+build/
+
+# Visual Studio files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Visual C++ intermediate files
+*.obj
+*.o
+*.pch
+*.pdb
+
+# Executables and libraries
+*.exe
+*.dll
+*.lib
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDEs
+.vscode/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Images (built by renders)
+*.png
+*.exr
